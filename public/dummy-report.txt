@@ -1,0 +1,1 @@
+SkillKwiz - Candidate Assessment Reportecho Candidate: K. Pradeep Kishorecho Skills: C#, Java, SQLecho Percentile Score: 85echo Location: Bangaloreecho Result: Qualifiedecho Sample report for demonstration purposes.

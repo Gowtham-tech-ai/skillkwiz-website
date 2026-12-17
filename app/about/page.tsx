@@ -13,7 +13,7 @@ export default function AboutPage() {
           loop
           playsInline
         >
-          <source src="/images/homepage/banner_video.mp4" type="video/mp4" />
+          <source src="/images/homepage/banner_video.optimized.mp4" type="video/mp4" />
           Your browser does not support the video tag.
         </video>
         <div className="max-w-7xl mx-auto px-6 py-16 relative z-10">
@@ -215,7 +215,7 @@ export default function AboutPage() {
               poster="/images/aboutpage/about_video.png"
             >
               <source
-                src="/images/aboutpage/about_video.mp4"
+                src="/images/aboutpage/about_video.optimized.mp4"
                 type="video/mp4"
               />
               Your browser does not support the video tag.

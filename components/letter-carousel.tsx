@@ -35,7 +35,7 @@ const slides: CarouselSlide[] = [
     description:
       "Continuous improvement through personalized feedback.",
     backgroundImage:
-      "/images/homepage/Carousel/Secure Center.jpg",
+      "/images/homepage/Carousel/Secure Center.webp",
   },
   {
     letters: ["H", "I", "R", "E"],
@@ -43,7 +43,7 @@ const slides: CarouselSlide[] = [
     description:
       "Connect verified skills with the right opportunities.",
     backgroundImage:
-      "/images/homepage/Carousel/Skill Library.jpg",
+      "/images/homepage/Carousel/Skill Library.webp",
   },
 ];
 

@@ -24,7 +24,7 @@ export default function HomePage() {
           poster="/images/homepage/home_globe.gif"
         >
           <source
-            src="/images/homepage/banner_video.mp4"
+            src="/images/homepage/banner_video.optimized.mp4"
             type="video/mp4"
           />
         </video>
